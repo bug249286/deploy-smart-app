@@ -1,0 +1,30 @@
+{
+  "appName": "service-xxx",
+  "appBuild": "service-xxx",
+  "serviceName": "service-xxx",
+  "basename": "service",
+  "useEnv": true,
+
+  "port_publish": "25022",
+  "port_app": "9999",
+  "health_path": "/health",
+  "replicas": 1,
+
+  "network": "shared-overlay",
+  "attach_containers": [],
+  "volume": "",
+  "command": "",
+  "user": "",
+
+  "advertiseAddr": "",
+
+  "packageJsonPath": "../../package.json",
+
+  "server": {
+    "sudo": "",
+    "host": "xxx",
+    "username": "xxx",
+    "pem": "xxx",
+    "deploymentDir": "xxx"
+  }
+}

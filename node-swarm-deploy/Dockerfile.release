@@ -1,0 +1,8 @@
+# ============================================================================
+# RELEASE IMAGE บางๆ — base(node_modules) + src ใหม่ แค่ layer เดียว build เร็วมาก
+# ============================================================================
+# methods-remote.js จะสร้าง/เขียนทับไฟล์นี้บน server เองตามค่า useEnv (ไฟล์นี้เป็นแค่ template อ้างอิง)
+ARG BASE
+FROM ${BASE}
+COPY src /usr/src/app/src
+COPY .env /usr/src/app/.env

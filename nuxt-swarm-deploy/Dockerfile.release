@@ -1,0 +1,8 @@
+# ============================================================================
+# RELEASE IMAGE บางๆ — base + .output ใหม่ แค่ layer เดียว build เร็วมาก
+# ============================================================================
+# methods-remote.js จะสร้าง/เขียนทับไฟล์นี้บน server เองตามค่า useEnv (ไฟล์นี้เป็นแค่ template อ้างอิง)
+ARG BASE
+FROM ${BASE}
+COPY .output /usr/src/app/.output
+COPY .env /usr/src/app/.env

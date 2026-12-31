@@ -1,0 +1,10 @@
+# ============================================================================
+# RELEASE IMAGE บางๆ — base(node_modules) + dist ใหม่ แค่ layer เดียว build เร็วมาก
+# ============================================================================
+# BASE = ${basename}:${image-base-version} ที่มี node_modules อยู่แล้ว (ไม่ rebuild)
+# methods-remote.js จะสร้าง/เขียนทับไฟล์นี้บน server เองตามค่า useEnv (ไฟล์นี้เป็นแค่ template อ้างอิง)
+ARG BASE
+FROM ${BASE}
+COPY dist /usr/src/app/dist
+COPY .env /usr/src/app/.env
+COPY .env /usr/src/app/dist/.env

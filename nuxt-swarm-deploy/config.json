@@ -1,0 +1,30 @@
+{
+  "appName": "erp-xxx",
+  "appBuild": "erp-xxx",
+  "serviceName": "erp-xxx",
+  "basename": "erp-xxx",
+  "useEnv": true,
+
+  "port_publish": "23001",
+  "port_app": "3000",
+  "health_path": "/",
+  "replicas": 1,
+
+  "network": "shared-overlay",
+  "attach_containers": [],
+  "volume": "",
+  "command": "",
+  "user": "1000:1000",
+
+  "advertiseAddr": "",
+
+  "packageJsonPath": "../package.json",
+
+  "server": {
+    "sudo": "",
+    "host": "xxx",
+    "username": "xxx",
+    "pem": "xxx",
+    "deploymentDir": "xxx"
+  }
+}

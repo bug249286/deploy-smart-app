@@ -1,0 +1,31 @@
+{
+  "appName": "erp-gateway",
+  "appBuild": "erp-gateway",
+  "serviceName": "erp-gateway",
+  "basename": "erp-base",
+  "multiapp": false,
+  "useEnv": true,
+  "port_publish": "25022",
+  "port_app": "9999",
+  "health_path": "/health",
+  "replicas": 1,
+  "network": "shared-backend",
+  "attach_containers": [],
+  "volume": "--mount type=bind,source=/var/www/erp-static,target=/usr/src/app/public",
+  "command": "--host host.docker.internal:host-gateway",
+  "user": "1000:1000",
+  "advertiseAddr": "",
+  "migration": {
+    "is_run": "N",
+    "db_user": "",
+    "db_pwd": ""
+  },
+  "packageJsonPath": "../package.json",
+  "server": {
+    "sudo": "",
+    "host": "203.0.113.10",
+    "username": "deploy",
+    "pem": "/path/to/ssh-key",
+    "deploymentDir": "/home/deploy/apps"
+  }
+}
